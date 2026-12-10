@@ -1,0 +1,9 @@
+Model,Architecture,Accuracy (%),95% Bootstrap CI,ci_low,ci_high,Avg Turns,Avg Tokens
+Qwen2.5-1.5B,Zero-Shot CoT,3.75,"[0.0, 8.75]",0.0,8.75,1.0,200.7
+Qwen2.5-1.5B,Single-Shot Tool,45.0,"[33.75, 56.25]",33.75,56.25,1.0,216.84
+Qwen2.5-1.5B,Blind Retry (Max 3),45.0,"[33.75, 56.25]",33.75,56.25,2.1,492.93
+Qwen2.5-1.5B,Verifiable Self-Correction (Max 3),47.5,"[36.25, 58.75]",36.25,58.75,2.09,463.77
+Qwen2.5-3B,Zero-Shot CoT,2.5,"[0.0, 6.25]",0.0,6.25,1.0,143.4
+Qwen2.5-3B,Single-Shot Tool,35.0,"[25.0, 46.25]",25.0,46.25,1.0,214.31
+Qwen2.5-3B,Blind Retry (Max 3),58.75,"[47.5, 70.0]",47.5,70.0,2.06,415.91
+Qwen2.5-3B,Verifiable Self-Correction (Max 3),72.5,"[62.5, 82.5]",62.5,82.5,1.93,373.62

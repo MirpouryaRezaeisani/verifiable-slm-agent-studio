@@ -1,0 +1,181 @@
+{
+  "master_table": [
+    {
+      "Model": "Qwen2.5-1.5B",
+      "Architecture": "Zero-Shot CoT",
+      "Accuracy (%)": 3.75,
+      "95% Bootstrap CI": "[0.0, 8.75]",
+      "ci_low": 0.0,
+      "ci_high": 8.75,
+      "Avg Turns": 1.0,
+      "Avg Tokens": 200.7
+    },
+    {
+      "Model": "Qwen2.5-1.5B",
+      "Architecture": "Single-Shot Tool",
+      "Accuracy (%)": 45.0,
+      "95% Bootstrap CI": "[33.75, 56.25]",
+      "ci_low": 33.75,
+      "ci_high": 56.25,
+      "Avg Turns": 1.0,
+      "Avg Tokens": 216.84
+    },
+    {
+      "Model": "Qwen2.5-1.5B",
+      "Architecture": "Blind Retry (Max 3)",
+      "Accuracy (%)": 45.0,
+      "95% Bootstrap CI": "[33.75, 56.25]",
+      "ci_low": 33.75,
+      "ci_high": 56.25,
+      "Avg Turns": 2.1,
+      "Avg Tokens": 492.93
+    },
+    {
+      "Model": "Qwen2.5-1.5B",
+      "Architecture": "Verifiable Self-Correction (Max 3)",
+      "Accuracy (%)": 47.5,
+      "95% Bootstrap CI": "[36.25, 58.75]",
+      "ci_low": 36.25,
+      "ci_high": 58.75,
+      "Avg Turns": 2.09,
+      "Avg Tokens": 463.77
+    },
+    {
+      "Model": "Qwen2.5-3B",
+      "Architecture": "Zero-Shot CoT",
+      "Accuracy (%)": 2.5,
+      "95% Bootstrap CI": "[0.0, 6.25]",
+      "ci_low": 0.0,
+      "ci_high": 6.25,
+      "Avg Turns": 1.0,
+      "Avg Tokens": 143.4
+    },
+    {
+      "Model": "Qwen2.5-3B",
+      "Architecture": "Single-Shot Tool",
+      "Accuracy (%)": 35.0,
+      "95% Bootstrap CI": "[25.0, 46.25]",
+      "ci_low": 25.0,
+      "ci_high": 46.25,
+      "Avg Turns": 1.0,
+      "Avg Tokens": 214.31
+    },
+    {
+      "Model": "Qwen2.5-3B",
+      "Architecture": "Blind Retry (Max 3)",
+      "Accuracy (%)": 58.75,
+      "95% Bootstrap CI": "[47.5, 70.0]",
+      "ci_low": 47.5,
+      "ci_high": 70.0,
+      "Avg Turns": 2.06,
+      "Avg Tokens": 415.91
+    },
+    {
+      "Model": "Qwen2.5-3B",
+      "Architecture": "Verifiable Self-Correction (Max 3)",
+      "Accuracy (%)": 72.5,
+      "95% Bootstrap CI": "[62.5, 82.5]",
+      "ci_low": 62.5,
+      "ci_high": 82.5,
+      "Avg Turns": 1.93,
+      "Avg Tokens": 373.62
+    }
+  ],
+  "mcnemar_tests": {
+    "1.5B_CoT_vs_SingleTool": {
+      "a_only": 0,
+      "b_only": 33,
+      "discordant": 33,
+      "p_value": 0.0,
+      "significant_0_05": true
+    },
+    "1.5B_SingleTool_vs_SelfCorrect": {
+      "a_only": 0,
+      "b_only": 2,
+      "discordant": 2,
+      "p_value": 0.5,
+      "significant_0_05": false
+    },
+    "1.5B_BlindRetry_vs_SelfCorrect": {
+      "a_only": 0,
+      "b_only": 2,
+      "discordant": 2,
+      "p_value": 0.5,
+      "significant_0_05": false
+    },
+    "3B_CoT_vs_SingleTool": {
+      "a_only": 2,
+      "b_only": 28,
+      "discordant": 30,
+      "p_value": 1e-06,
+      "significant_0_05": true
+    },
+    "3B_SingleTool_vs_SelfCorrect": {
+      "a_only": 0,
+      "b_only": 30,
+      "discordant": 30,
+      "p_value": 0.0,
+      "significant_0_05": true
+    },
+    "3B_BlindRetry_vs_SelfCorrect": {
+      "a_only": 0,
+      "b_only": 11,
+      "discordant": 11,
+      "p_value": 0.000977,
+      "significant_0_05": true
+    },
+    "1.5B_SelfCorrect_vs_3B_SelfCorrect": {
+      "a_only": 1,
+      "b_only": 21,
+      "discordant": 22,
+      "p_value": 1.1e-05,
+      "significant_0_05": true
+    }
+  },
+  "recovery_1_5B": [
+    {
+      "Error_Type": "SchemaValidationError",
+      "Turn1_Failures": 43,
+      "Recovered_by_Turn3": 2,
+      "Recovery_Rate_Pct": 4.7
+    },
+    {
+      "Error_Type": "WrongOrEmptyOutput",
+      "Turn1_Failures": 1,
+      "Recovered_by_Turn3": 0,
+      "Recovery_Rate_Pct": 0.0
+    }
+  ],
+  "recovery_3B": [
+    {
+      "Error_Type": "NameError",
+      "Turn1_Failures": 37,
+      "Recovered_by_Turn3": 19,
+      "Recovery_Rate_Pct": 51.4
+    },
+    {
+      "Error_Type": "WrongOrEmptyOutput",
+      "Turn1_Failures": 12,
+      "Recovered_by_Turn3": 11,
+      "Recovery_Rate_Pct": 91.7
+    },
+    {
+      "Error_Type": "SchemaValidationError",
+      "Turn1_Failures": 1,
+      "Recovered_by_Turn3": 0,
+      "Recovery_Rate_Pct": 0.0
+    },
+    {
+      "Error_Type": "IndexError",
+      "Turn1_Failures": 1,
+      "Recovered_by_Turn3": 0,
+      "Recovery_Rate_Pct": 0.0
+    },
+    {
+      "Error_Type": "SyntaxError",
+      "Turn1_Failures": 1,
+      "Recovered_by_Turn3": 0,
+      "Recovery_Rate_Pct": 0.0
+    }
+  ]
+}

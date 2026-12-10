@@ -1,0 +1,62 @@
+{
+  "model_key": "small",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "modes": {
+    "zero_shot_cot": {
+      "accuracy_pct": 3.75,
+      "solved": 3,
+      "total": 80,
+      "avg_turns": 1.0,
+      "avg_tokens": 200.7,
+      "wall_time_sec": 155.8,
+      "by_category_pct": {
+        "algorithmic_synthesis": 0.0,
+        "combinatorics": 10.0,
+        "dynamical_systems": 0.0,
+        "tabular_analytics": 5.0
+      }
+    },
+    "single_shot_tool": {
+      "accuracy_pct": 45.0,
+      "solved": 36,
+      "total": 80,
+      "avg_turns": 1.0,
+      "avg_tokens": 216.8,
+      "wall_time_sec": 135.2,
+      "by_category_pct": {
+        "algorithmic_synthesis": 0.0,
+        "combinatorics": 85.0,
+        "dynamical_systems": 0.0,
+        "tabular_analytics": 95.0
+      }
+    },
+    "blind_retry": {
+      "accuracy_pct": 45.0,
+      "solved": 36,
+      "total": 80,
+      "avg_turns": 2.1,
+      "avg_tokens": 492.9,
+      "wall_time_sec": 353.9,
+      "by_category_pct": {
+        "algorithmic_synthesis": 0.0,
+        "combinatorics": 85.0,
+        "dynamical_systems": 0.0,
+        "tabular_analytics": 95.0
+      }
+    },
+    "verifiable_self_correction": {
+      "accuracy_pct": 47.5,
+      "solved": 38,
+      "total": 80,
+      "avg_turns": 2.09,
+      "avg_tokens": 463.8,
+      "wall_time_sec": 308.0,
+      "by_category_pct": {
+        "algorithmic_synthesis": 0.0,
+        "combinatorics": 90.0,
+        "dynamical_systems": 0.0,
+        "tabular_analytics": 100.0
+      }
+    }
+  }
+}

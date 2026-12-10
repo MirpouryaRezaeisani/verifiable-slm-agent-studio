@@ -1,0 +1,15 @@
+seed: 42
+models:
+  small: "Qwen/Qwen2.5-1.5B-Instruct"
+  medium: "Qwen/Qwen2.5-3B-Instruct"
+
+benchmark:
+  tasks_per_category: 20
+  data_path: "data/v_agent_bench.jsonl"
+
+agent:
+  max_turns: 3
+  sandbox_timeout_sec: 3.0
+  max_new_tokens: 512
+  batch_size: 16
+  repair_temperature: 0.2
